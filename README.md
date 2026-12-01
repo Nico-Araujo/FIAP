@@ -51,7 +51,7 @@ Organizar e versionar todo o fluxo de desenvolvimento acadêmico, garantindo:
 | [1º ano · 2025](1TIAO/README.md) | FarmTech Solutions, Hermes Reply e Global Solutions de 2025 |
 | [2º ano · 2026](2TIAO/README.md) | CardioIA, Genoma360 (Dasa) e Global Solutions de 2026 |
 
-Os índices levam às entregas por fase, sprint ou semestre e registram os repositórios de origem.
+Os índices levam às entregas por fase, sprint ou semestre.
 
 ---
 
