@@ -1,0 +1,24 @@
+{
+  "source": "Web React/Vite local + FastAPI e Ollama reais; telemetria sintética enviada por HTTP de teste, sem Wokwi nesta execução",
+  "synthetic_only": true,
+  "at": "2026-11-11T01:42:31.814Z",
+  "login_status": 200,
+  "valida": {
+    "measurement_id": "med-5af1705b6b9846a09f93be14e87a3173",
+    "received_at": "2026-11-11T01:42:33.390573Z",
+    "duplicate": false
+  },
+  "conversa": "Resposta concluída exibida após o fim do polling do job.",
+  "fora_da_faixa": {
+    "measurement_id": "med-d39517c4b7ea4530bbda8888b077fbf9",
+    "received_at": "2026-11-11T01:43:56.180026Z",
+    "duplicate": false
+  },
+  "checks": [
+    "Login real com CORS",
+    "Leitura 81 BPM e análise",
+    "Chat com resposta persistida",
+    "Leitura 180 BPM sem score e recomendação marcada como anterior",
+    "Saída da sessão"
+  ]
+}

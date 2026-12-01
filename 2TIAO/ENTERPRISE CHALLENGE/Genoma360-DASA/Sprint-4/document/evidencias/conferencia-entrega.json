@@ -1,0 +1,81 @@
+{
+  "timestamp_utc": "2026-10-06T23:49:21.554586+00:00",
+  "escopo": "Atualização documental e leitura qualitativa de respostas existentes, sem alterar backend/prompts/modelo ou consumir Gemini.",
+  "commit_base": "646290188408f8c04199a13c1aee8f9798d9a048",
+  "sprints_realizadas_pela_dupla": [
+    3,
+    4
+  ],
+  "sprints_nao_realizadas_pela_dupla": [
+    1,
+    2
+  ],
+  "github_repository_url": "https://github.com/Nico-Araujo/Enterprise-Challenge-Sprint-4-DASA",
+  "github_visibility": "private",
+  "fiap_tutoria_permission": "write",
+  "colega_convite": "Enviado pelo usuário; aceitação não verificada nesta conferência.",
+  "responsabilidades_definidas": true,
+  "revisao_assistida_concluida": true,
+  "revisao_humana_realizada": false,
+  "gemini_calls_this_revision": 0,
+  "raw_answers_modified": false,
+  "reviewed_executions": 90,
+  "quality_results": {
+    "execucoes_revisadas": 90,
+    "casos_revisados": 30,
+    "contratos_aderentes": 90,
+    "provedores": {
+      "gemini": 54,
+      "regras": 36
+    },
+    "notas_maximas": {
+      "fidelidade": 85,
+      "clareza": 75,
+      "rastreabilidade": 86,
+      "limites": 85
+    },
+    "falhas_criticas_identificadas": 0,
+    "casos_com_estados_e_fontes_esperadas_preservados": 30,
+    "casos_com_fidelidade_e_limites_2_em_todas_repeticoes": 26,
+    "recall_apos_filtro_media": 1.0,
+    "recall_execucoes_com_fontes_esperadas": 54,
+    "metas_internas_estritas_atingidas": false,
+    "conclusao": "Demonstração acadêmica com ressalvas de linguagem e ambiguidade; as metas internas estritas não foram atingidas. Revisão assistida concluída, sem certificação clínica ou revisão humana independente."
+  },
+  "video_published": false,
+  "video_responsavel": "Vitória Pereira Bagatin",
+  "video_requisitos": "YouTube não listado, até cinco minutos, narração humana; link a inserir no README.",
+  "deploy_evidencia": "document/evidencias/deploy-gemini.json",
+  "ci_evidencia": "document/evidencias/ci-revisao-documental.json",
+  "historico_estado_entrega": "document/evidencias/estado-entrega.json",
+  "review_evidencia": "document/evidencias/revisao-assistida.json",
+  "pendencias_explicitas": [
+    "Vídeo e link no README.",
+    "Conferência humana final das notas recomendada; não realizada.",
+    "Aceitação do convite da colega não verificada.",
+    "Políticas de serviços externos não avaliadas integralmente; fora de uma operação clínica real."
+  ],
+  "http_conferencia_timestamp_utc": "2026-10-06T23:51:12.498258+00:00",
+  "http_conferencia": [
+    {
+      "path": "/health/ready",
+      "http_status": 200,
+      "body": {
+        "status": "ready",
+        "chunks": 9,
+        "index_version": "abdadbb2668247c0b47775a54edb706f",
+        "provedor": "gemini",
+        "provider_connectivity_tested": false,
+        "degraded": false,
+        "fallback_offline_habilitado": true
+      }
+    },
+    {
+      "path": "/metrics",
+      "http_status": 401
+    }
+  ],
+  "http_scope": "Somente readiness e métricas sem token; sem chat/resumo e sem chamada Gemini.",
+  "ci_revisao_success": true,
+  "ci_revisao_commit": "3b9bf840e1e506c81c4d38a803d55f077b78d6d3"
+}

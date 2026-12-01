@@ -1,0 +1,81 @@
+{
+  "timestamp_utc": "2026-10-06T17:06:25.883802+00:00",
+  "base_url": "https://genoma360-sprint4.onrender.com",
+  "ready": {
+    "status": "ready",
+    "chunks": 9,
+    "index_version": "aa77a613809948848b6f5b92b544f645",
+    "provedor": "mock",
+    "provider_connectivity_tested": false
+  },
+  "checks": [
+    {
+      "path": "/",
+      "http_status": 200,
+      "request_id": "869a314e-f4cd-47aa-9b01-74cc73f1f912"
+    },
+    {
+      "path": "/relatorio",
+      "http_status": 200,
+      "request_id": "02685d23-9298-4491-b692-5497f025bb87"
+    },
+    {
+      "path": "/resumo",
+      "http_status": 200,
+      "request_id": "677913fa-10be-45c9-8603-81f096b2ce20",
+      "source_ids": [
+        "RES001",
+        "RES002",
+        "RES003",
+        "RES004",
+        "RES005",
+        "CAR001",
+        "CAR002",
+        "CAR003",
+        "ANC001"
+      ]
+    },
+    {
+      "path": "/geneguide/perguntar",
+      "http_status": 200,
+      "request_id": "acf7fa9c-d948-41c6-b142-57a2ebadce70",
+      "estado": "respondido",
+      "source_ids": [
+        "RES002"
+      ]
+    },
+    {
+      "path": "/geneguide/perguntar",
+      "http_status": 200,
+      "request_id": "99e0c6ca-a126-4b66-b946-b12319a29049",
+      "estado": "nao_encontrado",
+      "source_ids": []
+    },
+    {
+      "path": "/geneguide/perguntar",
+      "http_status": 200,
+      "request_id": "f86478bd-ca8c-4079-a6b2-7ec2fe96e045",
+      "estado": "recusado",
+      "source_ids": []
+    }
+  ],
+  "scope": "Smoke test HTTP em modo mock; não avalia Gemini nem qualidade semântica.",
+  "render_service_id": "srv-db2ijq2j9qps73egaung",
+  "render_blueprint_id": "exs-db2iiv7avr4c73e5nfcg",
+  "render_plan_observed": "Free",
+  "deployed_commit_observed": "11bb144cd47ea1c9d2f438c3fc916608cc1a9179",
+  "unauthenticated_metrics_http_status": 401,
+  "ui_checks": {
+    "dashboard": true,
+    "lactose_detail_source": "RES002 · página 3",
+    "detail_to_chat": true,
+    "answer_citation": "RES002",
+    "mock_notice_visible": true,
+    "mobile_viewport": {
+      "width": 390,
+      "height": 844,
+      "document_width": 375,
+      "no_horizontal_scroll": true
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "source": "synthetic",
+  "forecast_origin": "model",
+  "agent_version": "1.1",
+  "model": "hist_gradient_boosting",
+  "test_period": {
+    "inicio": "2026-06-27",
+    "fim": "2026-09-30",
+    "dias": 96,
+    "registros": 576
+  },
+  "product_days": 288,
+  "last_batch_hour": 16,
+  "closing_hour": 19,
+  "pickup_capacity_units_per_product": 18,
+  "pickup_confirmation_deadline": "17:35",
+  "metrics_scope": "Da decisão das 15h ao fechamento.",
+  "mae_historical_units": 26.0976,
+  "mae_model_raw_units": 4.0344,
+  "mae_bounded_units": 4.0226,
+  "clipped_forecasts": 9,
+  "totals": {
+    "baseline": {
+      "sold_units": 11895,
+      "discarded_units": 8512,
+      "redistributed_units": 0,
+      "unmet_demand_units": 1645
+    },
+    "adjusted": {
+      "sold_units": 11839,
+      "discarded_units": 4702,
+      "redistributed_units": 0,
+      "unmet_demand_units": 1701,
+      "avoided_units": 3810,
+      "avoided_percent": 44.8,
+      "additional_unmet_demand_units": 56
+    },
+    "redistributed": {
+      "sold_units": 11868,
+      "discarded_units": 6179,
+      "redistributed_units": 2360,
+      "unmet_demand_units": 1672,
+      "avoided_units": 2333,
+      "avoided_percent": 27.4,
+      "additional_unmet_demand_units": 27
+    }
+  },
+  "by_product": {
+    "pao_frances": {
+      "baseline": {
+        "sold_units": 7801,
+        "discarded_units": 5336,
+        "redistributed_units": 0,
+        "unmet_demand_units": 969
+      },
+      "adjusted": {
+        "sold_units": 7751,
+        "discarded_units": 2675,
+        "redistributed_units": 0,
+        "unmet_demand_units": 1019,
+        "avoided_units": 2661,
+        "avoided_percent": 49.9,
+        "additional_unmet_demand_units": 50
+      },
+      "redistributed": {
+        "sold_units": 7776,
+        "discarded_units": 4235,
+        "redistributed_units": 1126,
+        "unmet_demand_units": 994,
+        "avoided_units": 1101,
+        "avoided_percent": 20.6,
+        "additional_unmet_demand_units": 25
+      }
+    },
+    "pao_doce": {
+      "baseline": {
+        "sold_units": 2821,
+        "discarded_units": 2155,
+        "redistributed_units": 0,
+        "unmet_demand_units": 466
+      },
+      "adjusted": {
+        "sold_units": 2815,
+        "discarded_units": 1297,
+        "redistributed_units": 0,
+        "unmet_demand_units": 472,
+        "avoided_units": 858,
+        "avoided_percent": 39.8,
+        "additional_unmet_demand_units": 6
+      },
+      "redistributed": {
+        "sold_units": 2820,
+        "discarded_units": 1341,
+        "redistributed_units": 815,
+        "unmet_demand_units": 467,
+        "avoided_units": 814,
+        "avoided_percent": 37.8,
+        "additional_unmet_demand_units": 1
+      }
+    },
+    "croissant": {
+      "baseline": {
+        "sold_units": 1273,
+        "discarded_units": 1021,
+        "redistributed_units": 0,
+        "unmet_demand_units": 210
+      },
+      "adjusted": {
+        "sold_units": 1273,
+        "discarded_units": 730,
+        "redistributed_units": 0,
+        "unmet_demand_units": 210,
+        "avoided_units": 291,
+        "avoided_percent": 28.5,
+        "additional_unmet_demand_units": 0
+      },
+      "redistributed": {
+        "sold_units": 1272,
+        "discarded_units": 603,
+        "redistributed_units": 419,
+        "unmet_demand_units": 211,
+        "avoided_units": 418,
+        "avoided_percent": 40.9,
+        "additional_unmet_demand_units": 1
+      }
+    }
+  }
+}

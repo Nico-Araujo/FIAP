@@ -1,0 +1,20 @@
+variavel,disponivel_em,descricao
+produto,início do dia,produto (categoria)
+horario_corte,momento da decisão,15 ou 17
+dia_semana,início do dia,0=seg … 6=dom
+mes,início do dia,mês do ano
+feriado,início do dia,0/1
+dia_pagamento,início do dia,"dias 5, 6, 7 e 20"
+temp_max,início do dia,previsão de temperatura máxima
+chuva_mm,início do dia,previsão de chuva
+produzido_ate_corte,no corte,unidades já produzidas
+vendas_ate_corte,no corte,vendas acumuladas até o corte
+nao_atendida_ate_corte,no corte,demanda perdida até o corte
+estoque_no_corte,no corte,estoque ao fim da hora anterior ao corte
+vendas_ultima_hora,no corte,vendas na hora corte−1
+vendas_penultima_hora,no corte,vendas na hora corte−2
+producao_planejada_restante,no corte,lotes ainda planejados (plano da rotina)
+estoque_projetado_sem_venda,derivada no corte,estoque_no_corte + producao_planejada_restante
+ritmo_vendas_2h,derivada no corte,média de vendas das duas últimas horas
+giro_ate_corte,derivada no corte,vendas_ate_corte / (produzido_ate_corte)
+hist_sobra_prod_dow,estatística do treino,média histórica de sobra por produto × dia da semana (só do treino)

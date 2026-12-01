@@ -1,0 +1,1 @@
+export default function Disclaimer() { return <div className="disclaimer"><strong>Aviso</strong><p>As informações são exclusivamente informativas e não substituem avaliação ou orientação de um profissional de saúde.</p></div> }

@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cenário de previsão de sobras na padaria",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "scenario_id", "source", "business_date", "timezone", "records"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "scenario_id": { "type": "string", "minLength": 1 },
+    "source": { "const": "synthetic" },
+    "business_date": { "type": "string", "format": "date" },
+    "timezone": { "const": "America/Sao_Paulo" },
+    "records": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/record" } }
+  },
+  "$defs": {
+    "units": { "type": "integer", "minimum": 0 },
+    "nullableUnits": { "anyOf": [{ "$ref": "#/$defs/units" }, { "type": "null" }] },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T(?:[01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](?:\\.[0-9]+)?[+-](?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["window", "cutoff_at", "product_id", "input", "context", "forecast", "recommendation"],
+      "properties": {
+        "window": { "enum": ["before_last_batch", "before_close"] },
+        "cutoff_at": { "$ref": "#/$defs/timestamp" },
+        "product_id": { "enum": ["pao_frances", "pao_doce", "croissant"] },
+        "input": { "$ref": "#/$defs/input" },
+        "context": { "$ref": "#/$defs/context" },
+        "forecast": { "$ref": "#/$defs/forecast" },
+        "recommendation": { "$ref": "#/$defs/recommendation" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "window": { "const": "before_last_batch" } } },
+          "then": {
+            "properties": {
+              "context": { "properties": { "redistribution": { "type": "null" } } },
+              "recommendation": { "properties": { "action": { "not": { "const": "offer_surplus" } } } }
+            }
+          },
+          "else": {
+            "properties": {
+              "input": { "properties": { "planned_batch_units": { "enum": [0, null] } } },
+              "recommendation": { "properties": { "action": { "not": { "const": "reduce_next_batch" } } } }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "forecast": { "properties": { "status": { "const": "ok" } } } } },
+          "then": {
+            "properties": {
+              "input": {
+                "properties": {
+                  "stock_units": { "$ref": "#/$defs/units" },
+                  "produced_units": { "$ref": "#/$defs/units" },
+                  "sold_units": { "$ref": "#/$defs/units" },
+                  "planned_batch_units": { "$ref": "#/$defs/units" }
+                }
+              },
+              "recommendation": { "properties": { "action": { "not": { "const": "review_data" } } } }
+            }
+          },
+          "else": {
+            "properties": {
+              "input": {
+                "anyOf": [
+                  { "properties": { "stock_units": { "type": "null" } } },
+                  { "properties": { "produced_units": { "type": "null" } } },
+                  { "properties": { "sold_units": { "type": "null" } } },
+                  { "properties": { "planned_batch_units": { "type": "null" } } }
+                ]
+              },
+              "recommendation": { "properties": { "action": { "const": "review_data" } } }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "recommendation": { "properties": { "action": { "const": "offer_surplus" } } } } },
+          "then": { "properties": { "context": { "properties": { "redistribution": { "type": "object" } } } } }
+        }
+      ]
+    },
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["stock_units", "produced_units", "sold_units", "planned_batch_units"],
+      "properties": {
+        "stock_units": { "$ref": "#/$defs/nullableUnits" },
+        "produced_units": { "$ref": "#/$defs/nullableUnits" },
+        "sold_units": { "$ref": "#/$defs/nullableUnits" },
+        "planned_batch_units": { "$ref": "#/$defs/nullableUnits" }
+      }
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["redistribution"],
+      "properties": {
+        "redistribution": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "required": ["eligible_units", "capacity_units", "confirm_by_at"],
+          "properties": {
+            "eligible_units": { "$ref": "#/$defs/units" },
+            "capacity_units": { "$ref": "#/$defs/units" },
+            "confirm_by_at": { "$ref": "#/$defs/timestamp" }
+          }
+        }
+      }
+    },
+    "forecast": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "expected_surplus_units"],
+      "properties": {
+        "status": { "enum": ["ok", "insufficient_data"] },
+        "expected_surplus_units": { "type": ["number", "null"], "minimum": 0 }
+      },
+      "if": { "properties": { "status": { "const": "ok" } } },
+      "then": { "properties": { "expected_surplus_units": { "type": "number" } } },
+      "else": { "properties": { "expected_surplus_units": { "type": "null" } } }
+    },
+    "recommendation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["action", "status", "quantity_units", "reason_code", "reason", "act_by_at"],
+      "properties": {
+        "action": { "enum": ["reduce_next_batch", "offer_surplus", "maintain_plan", "review_data"] },
+        "status": { "enum": ["pending_approval", "no_action", "blocked"] },
+        "quantity_units": { "$ref": "#/$defs/units" },
+        "reason_code": { "type": "string" },
+        "reason": { "type": "string", "minLength": 1 },
+        "act_by_at": { "anyOf": [{ "$ref": "#/$defs/timestamp" }, { "type": "null" }] }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "action": { "const": "reduce_next_batch" },
+            "status": { "const": "pending_approval" },
+            "quantity_units": { "minimum": 1 },
+            "reason_code": { "const": "high_surplus_before_last_batch" },
+            "act_by_at": { "$ref": "#/$defs/timestamp" }
+          }
+        },
+        {
+          "properties": {
+            "action": { "const": "offer_surplus" },
+            "status": { "const": "pending_approval" },
+            "quantity_units": { "minimum": 1 },
+            "reason_code": { "const": "high_surplus_with_pickup" },
+            "act_by_at": { "$ref": "#/$defs/timestamp" }
+          }
+        },
+        {
+          "properties": {
+            "action": { "const": "maintain_plan" },
+            "status": { "const": "no_action" },
+            "quantity_units": { "const": 0 },
+            "reason_code": { "enum": ["low_surplus", "no_feasible_action"] },
+            "act_by_at": { "type": "null" }
+          }
+        },
+        {
+          "properties": {
+            "action": { "const": "review_data" },
+            "status": { "const": "blocked" },
+            "quantity_units": { "const": 0 },
+            "reason_code": { "const": "missing_operational_data" },
+            "act_by_at": { "type": "null" }
+          }
+        }
+      ]
+    }
+  }
+}

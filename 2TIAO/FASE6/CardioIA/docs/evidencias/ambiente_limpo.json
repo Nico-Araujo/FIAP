@@ -1,0 +1,33 @@
+{
+  "ambiente": "venv com Python 3.12 e fonte atual, sem .env ou OPENAI_API_KEY",
+  "ollama": "0.32.3",
+  "modelo_llm": "qwen3:0.6b",
+  "execucao": "LLM local real, sem substituto de teste",
+  "checagens": [
+    {
+      "comando": "python -m pip check",
+      "exit_code": 0,
+      "duracao_segundos": 0.36
+    },
+    {
+      "comando": "python -m pytest -q",
+      "exit_code": 0,
+      "duracao_segundos": 4.47
+    },
+    {
+      "comando": "python -m cardioia treinar",
+      "exit_code": 0,
+      "duracao_segundos": 2.4
+    },
+    {
+      "comando": "python -m cardioia agentes --caso data/exemplos/novo_caso.json --saida docs/evidencias/llm_local_alto.json",
+      "exit_code": 0,
+      "duracao_segundos": 18.87
+    },
+    {
+      "comando": "python -m cardioia agentes --caso data/exemplos/baixo_risco.json --saida docs/evidencias/llm_local_baixo.json",
+      "exit_code": 0,
+      "duracao_segundos": 14.67
+    }
+  ]
+}

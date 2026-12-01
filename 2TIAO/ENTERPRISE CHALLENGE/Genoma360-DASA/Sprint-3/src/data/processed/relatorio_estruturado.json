@@ -1,0 +1,100 @@
+{
+  "perfil": {
+    "id": "USR001",
+    "nome_ficticio": "Paciente Exemplo",
+    "data_relatorio": "10/03/2026"
+  },
+  "ancestralidade": [
+    {
+      "regiao": "Europa",
+      "percentual": 62
+    },
+    {
+      "regiao": "África",
+      "percentual": 18
+    },
+    {
+      "regiao": "América Indígena",
+      "percentual": 12
+    },
+    {
+      "regiao": "Ásia",
+      "percentual": 8
+    }
+  ],
+  "resultados": [
+    {
+      "id": "RES001",
+      "categoria": "Metabolismo",
+      "titulo": "Sensibilidade à cafeína",
+      "classificacao": "Moderada",
+      "texto_original": "A variante simulada identificada na região analisada está associada, em estudos populacionais fictícios de referência, a uma metabolização moderadamente mais lenta da cafeína. Isso sugere, de forma simulada, que o consumo de café em grandes quantidades no período da tarde pode estar associado a maior dificuldade para dormir em parte da população com este perfil.",
+      "explicacao_simplificada": null,
+      "pagina": 3,
+      "secao": "Resultados Genéticos"
+    },
+    {
+      "id": "RES002",
+      "categoria": "Nutrição",
+      "titulo": "Metabolismo de lactose",
+      "classificacao": "Baixa tolerância",
+      "texto_original": "Foi identificado, de forma simulada, um padrão genético associado a menor produção da enzima lactase na fase adulta. Em populações de referência fictícias, esse padrão está frequentemente associado a desconforto digestivo após consumo de laticínios em grande quantidade.",
+      "explicacao_simplificada": null,
+      "pagina": 3,
+      "secao": "Resultados Genéticos"
+    },
+    {
+      "id": "RES003",
+      "categoria": "Atividade física",
+      "titulo": "Perfil de fibras musculares",
+      "classificacao": "Predominância de fibras de contração rápida",
+      "texto_original": "O perfil simulado indica maior predominância de fibras musculares de contração rápida, associadas em literatura fictícia de referência a melhor resposta a exercícios de força e explosão, como treinos de alta intensidade e curta duração.",
+      "explicacao_simplificada": null,
+      "pagina": 3,
+      "secao": "Resultados Genéticos"
+    },
+    {
+      "id": "RES004",
+      "categoria": "Sono",
+      "titulo": "Cronotipo",
+      "classificacao": "Vespertino",
+      "texto_original": "A análise simulada aponta tendência a um cronotipo vespertino, ou seja, uma predisposição a maior disposição e alerta no período da noite, com preferência simulada por horários de sono mais tardios.",
+      "explicacao_simplificada": null,
+      "pagina": 3,
+      "secao": "Resultados Genéticos"
+    },
+    {
+      "id": "RES005",
+      "categoria": "Metabolismo",
+      "titulo": "Resposta simulada a vitamina D",
+      "classificacao": "Absorção reduzida",
+      "texto_original": "Foi identificado um padrão simulado associado, em referências fictícias, a menor eficiência na conversão da vitamina D a partir da exposição solar. Este é um dado exclusivamente ilustrativo para fins do projeto acadêmico.",
+      "explicacao_simplificada": null,
+      "pagina": 3,
+      "secao": "Resultados Genéticos"
+    }
+  ],
+  "caracteristicas": [
+    {
+      "id": "CAR001",
+      "titulo": "Percepção de sabor amargo",
+      "descricao": "Perfil simulado associado a maior sensibilidade a compostos amargos, podendo influenciar a preferência por determinados alimentos, como vegetais crucíferos e café mais forte.",
+      "pagina": 4,
+      "secao": "Características"
+    },
+    {
+      "id": "CAR002",
+      "titulo": "Tipo de cabelo",
+      "descricao": "Padrão genético simulado associado a fios de cabelo com tendência ondulada e espessura média.",
+      "pagina": 4,
+      "secao": "Características"
+    },
+    {
+      "id": "CAR003",
+      "titulo": "Resposta simulada ao sal",
+      "descricao": "Indicação simulada de leve maior sensibilidade ao sódio na dieta, sugerindo atenção moderada ao consumo de sal em excesso.",
+      "pagina": 4,
+      "secao": "Características"
+    }
+  ]
+}

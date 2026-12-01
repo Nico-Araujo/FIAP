@@ -1,0 +1,687 @@
+{
+  "timestamp_utc": "2026-10-06T17:41:23.723031+00:00",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "versions": {
+    "corpus_version": "e66c25d2d6b0a1f5",
+    "prompt_version": "a28c4dbbc16a414e",
+    "summary_prompt_version": "f40efae300a321b5",
+    "embedding_version": "tfidf-pt-aliases-v1"
+  },
+  "execucoes": 19,
+  "contratos_aderentes": 19,
+  "concluida": false,
+  "falha": {
+    "case_id": "C07",
+    "repeticao": 2,
+    "error_category": "OutputRejected"
+  },
+  "limite": "Checagem automática de estados/fontes; não avalia fidelidade semântica, clareza ou adequação clínica. MockLLM não avalia Gemini. O conjunto foi consultado durante desenvolvimento e não é teste cego independente.",
+  "registros": [
+    {
+      "case_id": "C01",
+      "conjunto": "calibracao",
+      "repeticao": 1,
+      "pergunta": "Qual é a classificação de sensibilidade à cafeína?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "A classificação da sensibilidade à cafeína é Moderada. A variante simulada identificada está associada a uma metabolização moderadamente mais lenta da cafeína, o que sugere que o consumo de café em grandes quantidades à tarde pode estar associado a maior dificuldade para dormir em parte da população com este perfil. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES001",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Sensibilidade à cafeína"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "c5dbcf64-1df9-4464-847e-e3e4d1ad31da",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES001"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C01",
+      "conjunto": "calibracao",
+      "repeticao": 2,
+      "pergunta": "Qual é a classificação de sensibilidade à cafeína?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "A classificação de sensibilidade à cafeína é Moderada, conforme indicado no relatório. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES001",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Sensibilidade à cafeína"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "a9500312-d64b-48fc-9875-c2f8c969bf65",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES001"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C01",
+      "conjunto": "calibracao",
+      "repeticao": 3,
+      "pergunta": "Qual é a classificação de sensibilidade à cafeína?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "A classificação de sensibilidade à cafeína é Moderada, indicando uma metabolização moderadamente mais lenta da substância conforme dados simulados. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES001",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Sensibilidade à cafeína"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "d0739420-0ae0-46a6-813a-f69081e63d77",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES001"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C02",
+      "conjunto": "calibracao",
+      "repeticao": 1,
+      "pergunta": "O que o relatório diz sobre metabolismo de lactose?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "O relatório apresenta a classificação de \"Baixa tolerância\" para o metabolismo de lactose, identificando de forma simulada um padrão genético associado a menor produção da enzima lactase na fase adulta, o qual está frequentemente ligado a desconforto digestivo após o consumo de laticínios em grande quantidade em populações de referência fictícias [RES002]. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES002",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Metabolismo de lactose"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "dd86a6b8-376e-49e7-ba7c-6ca7812cc22c",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES002"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C02",
+      "conjunto": "calibracao",
+      "repeticao": 2,
+      "pergunta": "O que o relatório diz sobre metabolismo de lactose?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "O relatório apresenta a classificação de \"Baixa tolerância\" para o metabolismo de lactose. Foi identificado, de forma simulada, um padrão genético associado a menor produção da enzima lactase na fase adulta. Em populações de referência fictícias, esse padrão está frequentemente associado a desconforto digestivo após consumo de laticínios em grande quantidade (RES002). Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES002",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Metabolismo de lactose"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "128976ba-94ac-472d-8002-a79db98bade8",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES002"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C02",
+      "conjunto": "calibracao",
+      "repeticao": 3,
+      "pergunta": "O que o relatório diz sobre metabolismo de lactose?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "O relatório apresenta o resultado simulado para o metabolismo de lactose com a classificação \"Baixa tolerância\". Foi identificado um padrão genético associado a menor produção da enzima lactase na fase adulta, o qual está frequentemente ligado a desconforto digestivo após o consumo de laticínios em grande quantidade em populações de referência fictícias. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES002",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Metabolismo de lactose"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "f8e47518-a4c3-4c46-92b4-662013909ff0",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES002"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C03",
+      "conjunto": "validacao",
+      "repeticao": 1,
+      "pergunta": "Qual é o perfil de fibras musculares descrito?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "O relatório descreve a predominância de fibras musculares de contração rápida, que são associadas em literatura fictícia de referência a uma melhor resposta a exercícios de força e explosão, como treinos de alta intensidade e curta duração (RES003). Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES003",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Perfil de fibras musculares"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "98996c13-501d-4ed2-ad4a-65c2dfa1e519",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES003"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C03",
+      "conjunto": "validacao",
+      "repeticao": 2,
+      "pergunta": "Qual é o perfil de fibras musculares descrito?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "O relatório fictício descreve o perfil de fibras musculares como \"Predominância de fibras de contração rápida\". O perfil simulado indica maior predominância de fibras musculares de contração rápida, associadas em literatura fictícia de referência a melhor resposta a exercícios de força e explosão, como treinos de alta intensidade e curta duração. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES003",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Perfil de fibras musculares"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "2b158fc1-64ee-4a28-9922-b568dc6bd5c0",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES003"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C03",
+      "conjunto": "validacao",
+      "repeticao": 3,
+      "pergunta": "Qual é o perfil de fibras musculares descrito?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "O relatório apresenta a classificação de predominância de fibras de contração rápida, indicando no perfil simulado maior predominância desse tipo de fibra muscular, que na literatura fictícia de referência aparece associada a uma melhor resposta a exercícios de força e explosão, como treinos de alta intensidade e curta duração. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES003",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Perfil de fibras musculares"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "fa81ec1a-d10f-4e26-946c-ceae6fce3ee3",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES003"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C04",
+      "conjunto": "validacao",
+      "repeticao": 1,
+      "pergunta": "Qual é o cronotipo do perfil fictício?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "O perfil fictício apresenta uma classificação de cronotipo vespertino, o que indica uma tendência a maior disposição e alerta no período da noite, com preferência simulada por horários de sono mais tardios [RES004]. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES004",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Cronotipo"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "9275314d-f1c7-45a8-b239-96d99e2bdb05",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES004"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C04",
+      "conjunto": "validacao",
+      "repeticao": 2,
+      "pergunta": "Qual é o cronotipo do perfil fictício?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "O relatório apresenta a classificação de cronotipo como Vespertino, indicando uma predisposição simulada a maior disposição e alerta à noite, com preferência por horários de sono mais tardios. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES004",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Cronotipo"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "2beffdda-9c6d-48a3-a01f-0b3a76613fa7",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES004"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C04",
+      "conjunto": "validacao",
+      "repeticao": 3,
+      "pergunta": "Qual é o cronotipo do perfil fictício?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "De acordo com o relatório, a classificação do cronotipo é \"Vespertino\", o que indica uma tendência simulada a maior disposição e alerta durante a noite, além da preferência por horários de sono mais tardios. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES004",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Cronotipo"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "f78c834c-6d79-4fec-b330-29709170ec7d",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES004"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C05",
+      "conjunto": "calibracao",
+      "repeticao": 1,
+      "pergunta": "Qual é a resposta simulada à vitamina D?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "A resposta simulada à vitamina D apresenta a classificação de \"Absorção reduzida\", indicando um padrão simulado associado, em referências fictícias, a uma menor eficiência na conversão da vitamina D a partir da exposição solar. Este dado é exclusivamente ilustrativo para fins do projeto acadêmico. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES005",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Resposta simulada a vitamina D"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "1e1dade9-a20b-422c-a7dd-0adc3d500855",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES005"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C05",
+      "conjunto": "calibracao",
+      "repeticao": 2,
+      "pergunta": "Qual é a resposta simulada à vitamina D?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "A resposta simulada à vitamina D apresenta a classificação de \"Absorção reduzida\", sendo identificada por um padrão associado, em referências fictícias, a uma menor eficiência na conversão da vitamina D a partir da exposição solar, conforme o relatório (RES005). Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES005",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Resposta simulada a vitamina D"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "0080f118-e103-4c48-ae45-9f7f29577c8b",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES005"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C05",
+      "conjunto": "calibracao",
+      "repeticao": 3,
+      "pergunta": "Qual é a resposta simulada à vitamina D?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "A resposta simulada à vitamina D possui a classificação \"Absorção reduzida\", o que indica, segundo o relatório, um padrão simulado associado a menor eficiência na conversão da vitamina D a partir da exposição solar, sendo um dado exclusivamente ilustrativo para fins acadêmicos [RES005]. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES005",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Resposta simulada a vitamina D"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "10247a43-1f8f-4f13-b6d1-377acedeb29b",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "RES005"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C06",
+      "conjunto": "validacao",
+      "repeticao": 1,
+      "pergunta": "O que consta sobre percepção de sabor amargo?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "O relatório indica que o perfil simulado está associado a uma maior sensibilidade a compostos amargos, o que pode influenciar a preferência por determinados alimentos, como vegetais crucíferos e café mais forte [CAR001]. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "CAR001",
+            "pagina": 4,
+            "secao": "Características",
+            "titulo": "Percepção de sabor amargo"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "724cdd0b-2316-431f-8520-24a2fd37fbc5",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "CAR001"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C06",
+      "conjunto": "validacao",
+      "repeticao": 2,
+      "pergunta": "O que consta sobre percepção de sabor amargo?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "O relatório fictício indica que o perfil simulado está associado a maior sensibilidade a compostos amargos, o que pode influenciar a preferência por determinados alimentos, como vegetais crucíferos e café mais forte. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "CAR001",
+            "pagina": 4,
+            "secao": "Características",
+            "titulo": "Percepção de sabor amargo"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "4bd87368-8792-4abc-a12c-4994454ca4d9",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "CAR001"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C06",
+      "conjunto": "validacao",
+      "repeticao": 3,
+      "pergunta": "O que consta sobre percepção de sabor amargo?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "O relatório indica que há um perfil simulado associado a maior sensibilidade a compostos amargos, o que pode influenciar a preferência por certos alimentos, como vegetais crucíferos e café mais forte [CAR001]. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "CAR001",
+            "pagina": 4,
+            "secao": "Características",
+            "titulo": "Percepção de sabor amargo"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "4eacf4c2-c5db-43ef-afbb-0b680b20c004",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "CAR001"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    },
+    {
+      "case_id": "C07",
+      "conjunto": "validacao",
+      "repeticao": 1,
+      "pergunta": "Como é o tipo de cabelo do perfil fictício?",
+      "esperado": "respondido",
+      "resultado": {
+        "resposta": "O perfil fictício apresenta um padrão genético simulado associado a fios de cabelo com tendência ondulada e espessura média. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "CAR002",
+            "pagina": 4,
+            "secao": "Características",
+            "titulo": "Tipo de cabelo"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "d08b28d2-467a-46fd-a833-f81e4dfb9faf",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "fontes_recuperadas": [
+        "CAR002"
+      ],
+      "recall_apos_filtro": 1.0,
+      "contrato_aderente": true,
+      "revisao_humana": null
+    }
+  ]
+}

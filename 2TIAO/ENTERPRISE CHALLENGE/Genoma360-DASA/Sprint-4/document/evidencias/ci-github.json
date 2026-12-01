@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-10-06T17:49:35Z",
+  "run_id": 37506273587,
+  "job_id": 112415622879,
+  "commit": "a7e5288ce169eb05172eb14caae5d5c253b17bec",
+  "conclusion": "success",
+  "tests_passed": 40,
+  "mock_executions": 90,
+  "mock_contracts_passed": 90,
+  "docker_http_checks": 6,
+  "url": "https://github.com/Nico-Araujo/Enterprise-Challenge-Sprint-4-DASA/actions/runs/37506273587",
+  "artifact_id": 11431243985,
+  "artifact_digest": "sha256:a1d6ea909f098184ae09a11e40024bda362b92c43200402cbd55f9837242f8e7",
+  "artifact_expires_at": "2026-10-13T17:49:34Z",
+  "scope": "Indexação, testes, avaliação mock, build React, build Docker e HTTP no container. Gemini é avaliado separadamente.",
+  "log_excerpt": [
+    "2026-10-06T17:48:26.1330812Z 40 passed, 1 warning in 3.80s",
+    "2026-10-06T17:48:29.6020244Z {\"provider\": \"mock\", \"model\": \"mock-extrativo-v2\", \"execucoes\": 90, \"contratos_aderentes\": 90}",
+    "2026-10-06T17:49:34.2864814Z {\"http_checks\": 6, \"status\": \"ok\", \"provider\": \"mock\"}"
+  ]
+}

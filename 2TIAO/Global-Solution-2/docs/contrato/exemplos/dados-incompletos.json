@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "padaria-dados-incompletos",
+  "source": "synthetic",
+  "business_date": "2026-11-08",
+  "timezone": "America/Sao_Paulo",
+  "records": [
+    {
+      "window": "before_close",
+      "cutoff_at": "2026-11-08T17:00:00-03:00",
+      "product_id": "croissant",
+      "input": {
+        "stock_units": null,
+        "produced_units": 90,
+        "sold_units": 60,
+        "planned_batch_units": 0
+      },
+      "context": { "redistribution": null },
+      "forecast": { "status": "insufficient_data", "expected_surplus_units": null },
+      "recommendation": {
+        "action": "review_data",
+        "status": "blocked",
+        "quantity_units": 0,
+        "reason_code": "missing_operational_data",
+        "reason": "Falta a contagem de croissants no horário de corte. Confira o estoque para calcular a previsão.",
+        "act_by_at": null
+      }
+    }
+  ]
+}

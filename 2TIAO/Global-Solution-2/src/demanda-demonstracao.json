@@ -1,0 +1,20 @@
+[
+  {
+    "scenario_id": "padaria-sobra-alta",
+    "product_id": "pao_frances",
+    "demand_15_to_17_units": 30,
+    "demand_17_to_close_units": 12
+  },
+  {
+    "scenario_id": "padaria-sobra-alta",
+    "product_id": "pao_doce",
+    "demand_15_to_17_units": 17,
+    "demand_17_to_close_units": 7
+  },
+  {
+    "scenario_id": "padaria-sobra-alta",
+    "product_id": "croissant",
+    "demand_15_to_17_units": 5,
+    "demand_17_to_close_units": 11
+  }
+]

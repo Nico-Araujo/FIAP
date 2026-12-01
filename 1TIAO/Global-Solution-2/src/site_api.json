@@ -1,0 +1,16 @@
+{
+  "camera_id": 2,
+  "timestamp": "2025-11-18T21:30:00",
+  "deteccoes": [
+    {
+      "classe": "person",
+      "confianca": 0.95,
+      "bbox": [100, 100, 200, 400]
+    },
+    {
+      "classe": "head",
+      "confianca": 0.88,
+      "bbox": [120, 100, 180, 150]
+    }
+  ]
+}

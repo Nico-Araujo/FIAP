@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:15,000
+A solução estima pico_risco em dados sintéticos e organiza ações simuladas com quatro agentes.
+
+2
+00:00:15,000 --> 00:00:35,000
+São 5.000 registros e dez features. O alvo vale 1 quando pelo menos duas das seis condições são verdadeiras.
+
+3
+00:00:35,000 --> 00:00:55,000
+O split é estratificado: 3.500 casos de treino e 1.500 de teste. O scaler aprende somente no treino.
+
+4
+00:00:55,000 --> 00:01:15,000
+A acurácia de 81,93% deve ser lida junto ao recall de 54,14%. Houve 183 picos sintéticos não detectados.
+
+5
+00:01:15,000 --> 00:01:35,000
+O SDK transfere entre agentes. As tools consultam o modelo e as regras; o LLM não inventa probabilidades.
+
+6
+00:01:35,000 --> 00:01:55,000
+Executamos o comando agentes com os dez atributos do caso. Os valores originais ficam protegidos no contexto.
+
+7
+00:01:55,000 --> 00:02:20,000
+Cada execução fez seis chamadas reais ao Qwen3 local: três handoffs e três tools. O histórico acompanha o caso.
+
+8
+00:02:20,000 --> 00:02:45,000
+O score real é 0.9986424786256043, classe alto. Os gatilhos acionados são P02, P05, P08 e P10.
+
+9
+00:02:45,000 --> 00:03:05,000
+No contraste, o modelo retorna baixo e nenhum protocolo. O guardrail confere score, classe, protocolos e ações.
+
+10
+00:03:05,000 --> 00:03:20,000
+O repositório reúne notebook, modelo, código e relatórios. Dados e protocolos são acadêmicos; não usar em pacientes reais.

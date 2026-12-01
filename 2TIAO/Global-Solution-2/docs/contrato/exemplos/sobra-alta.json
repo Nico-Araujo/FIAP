@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "padaria-sobra-alta",
+  "source": "synthetic",
+  "business_date": "2026-11-07",
+  "timezone": "America/Sao_Paulo",
+  "records": [
+    {
+      "window": "before_last_batch",
+      "cutoff_at": "2026-11-07T15:00:00-03:00",
+      "product_id": "pao_frances",
+      "input": {
+        "stock_units": 25,
+        "produced_units": 100,
+        "sold_units": 75,
+        "planned_batch_units": 40
+      },
+      "context": { "redistribution": null },
+      "forecast": { "status": "ok", "expected_surplus_units": 30.4 },
+      "recommendation": {
+        "action": "reduce_next_batch",
+        "status": "pending_approval",
+        "quantity_units": 22,
+        "reason_code": "high_surplus_before_last_batch",
+        "reason": "Com o lote de 40 pães, a previsão é de sobra de 30,4 unidades. Mantendo a margem de 8, o agente sugere reduzir o último lote em 22.",
+        "act_by_at": "2026-11-07T16:00:00-03:00"
+      }
+    },
+    {
+      "window": "before_close",
+      "cutoff_at": "2026-11-07T17:00:00-03:00",
+      "product_id": "pao_frances",
+      "input": {
+        "stock_units": 35,
+        "produced_units": 140,
+        "sold_units": 105,
+        "planned_batch_units": 0
+      },
+      "context": {
+        "redistribution": {
+          "eligible_units": 24,
+          "capacity_units": 18,
+          "confirm_by_at": "2026-11-07T17:35:00-03:00"
+        }
+      },
+      "forecast": { "status": "ok", "expected_surplus_units": 28.2 },
+      "recommendation": {
+        "action": "offer_surplus",
+        "status": "pending_approval",
+        "quantity_units": 18,
+        "reason_code": "high_surplus_with_pickup",
+        "reason": "A sobra prevista é de 28,2 pães. Após a margem de 8, o limite calculado é de 20 unidades, e a retirada simulada comporta 18.",
+        "act_by_at": "2026-11-07T17:35:00-03:00"
+      }
+    }
+  ]
+}

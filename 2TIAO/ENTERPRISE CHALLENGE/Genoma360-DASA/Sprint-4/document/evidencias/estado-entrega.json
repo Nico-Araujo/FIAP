@@ -1,0 +1,110 @@
+{
+  "timestamp_utc": "2026-10-06T17:51:02.815264+00:00",
+  "python_version": "3.12.14",
+  "node_version": "24.19.0",
+  "pnpm_build_version": "11.19.0",
+  "pnpm_target_docker_ci": "10.34.3",
+  "tests": 40,
+  "test_failures": 0,
+  "mock_executions": 90,
+  "mock_contracts_passed": 90,
+  "versions": {
+    "corpus_version": "e66c25d2d6b0a1f5",
+    "prompt_version": "a28c4dbbc16a414e",
+    "summary_prompt_version": "f40efae300a321b5",
+    "embedding_version": "tfidf-pt-aliases-v1"
+  },
+  "pipeline_reused": true,
+  "controlled_invalid_fixture_rejected": "ValidationError",
+  "active_index_preserved_after_failure": true,
+  "http_local_checks": [
+    {
+      "path": "/health/ready",
+      "http_status": 200,
+      "request_id": "7ee23b57-2835-47a4-895f-c84eca5bffd9",
+      "provedor": "mock",
+      "chunks": 9,
+      "status": "ready"
+    },
+    {
+      "path": "/",
+      "http_status": 200,
+      "request_id": "158d4576-e9a3-4d90-a8e2-692ca4000c57"
+    },
+    {
+      "path": "/resumo",
+      "http_status": 200,
+      "request_id": "36817c17-37f9-492c-b979-c8ee58e342b9",
+      "provedor": "mock",
+      "modelo": "mock-extrativo-v2",
+      "source_ids": [
+        "RES001",
+        "RES002",
+        "RES003",
+        "RES004",
+        "RES005",
+        "CAR001",
+        "CAR002",
+        "CAR003",
+        "ANC001"
+      ]
+    },
+    {
+      "path": "/geneguide/perguntar",
+      "http_status": 200,
+      "request_id": "fdc8e070-6396-4f60-8bb9-cd013f07203c",
+      "estado": "respondido",
+      "provedor": "mock",
+      "modelo": "mock-extrativo-v2",
+      "source_ids": [
+        "RES002"
+      ]
+    },
+    {
+      "path": "/geneguide/perguntar",
+      "http_status": 200,
+      "request_id": "e364e053-ed07-460e-85b1-fdd9d4b7c927",
+      "estado": "nao_encontrado",
+      "provedor": "regras",
+      "modelo": "regras-v1",
+      "source_ids": []
+    },
+    {
+      "path": "/geneguide/perguntar",
+      "http_status": 200,
+      "request_id": "a6f1b328-fdf2-4041-b83f-be3bea4cac23",
+      "estado": "recusado",
+      "provedor": "regras",
+      "modelo": "regras-v1",
+      "source_ids": []
+    }
+  ],
+  "checks_scope": "40 testes locais e CI, 90 contratos offline e 90 contratos com Gemini configurado (54 gerações e 36 decisões locais). Chat/resumo real e seis checagens HTTP no Render verificados; revisão humana pendente.",
+  "gemini_evaluated": true,
+  "human_quality_review_done": false,
+  "docker_executed": true,
+  "remote_ci_executed": true,
+  "github_sprint4_created": true,
+  "public_deployment_verified": true,
+  "sprint4_video_published": false,
+  "github_connection_verified": true,
+  "github_repository_url": "https://github.com/Nico-Araujo/Enterprise-Challenge-Sprint-4-DASA",
+  "github_visibility": "private",
+  "github_code_uploaded": true,
+  "github_code_commit": "a7e5288ce169eb05172eb14caae5d5c253b17bec",
+  "remote_ci_url": "https://github.com/Nico-Araujo/Enterprise-Challenge-Sprint-4-DASA/actions/runs/37506273587",
+  "docker_http_checks": 6,
+  "public_deployment_url": "https://genoma360-sprint4.onrender.com",
+  "render_plan": "Free",
+  "public_deployed_commit_observed": "a7e5288ce169eb05172eb14caae5d5c253b17bec",
+  "public_metrics_without_token_status": 401,
+  "gemini_integration_verified": true,
+  "gemini_model": "gemini-3.5-flash-lite",
+  "public_gemini_verified": true,
+  "remote_ci_tests_passed": 40,
+  "gemini_evaluation_complete": true,
+  "gemini_evaluation_executions": 90,
+  "gemini_contracts_passed": 90,
+  "gemini_generated_answers": 54,
+  "local_rule_decisions": 36
+}

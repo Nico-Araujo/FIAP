@@ -1,0 +1,29 @@
+{
+    "camera_id": 1,
+    "frame": "/content/hardhat_dataset/test/images/006178_jpg.rf.a602d5d48bc4d54115f44de14fa664c0.jpg",
+    "timestamp": "2025-11-18T21:55:11.424829",
+    "face_borrada": 1,
+    "deteccoes": [
+        {
+            "classe": "helmet",
+            "confianca": 0.8368901610374451,
+            "bbox": [
+                433.5989990234375,
+                198.47747802734375,
+                465.05194091796875,
+                231.787841796875
+            ]
+        },
+        {
+            "classe": "helmet",
+            "confianca": 0.8126407861709595,
+            "bbox": [
+                386.34515380859375,
+                187.75038146972656,
+                413.22637939453125,
+                218.1100311279297
+            ]
+        }
+    ],
+    "alerta": null
+}

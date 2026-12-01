@@ -1,0 +1,211 @@
+{
+  "modo": "openai_agents_sdk_llm_local",
+  "llm": {
+    "provedor": "ollama_local",
+    "modelo": "qwen3:0.6b",
+    "destino": "http://127.0.0.1:11434/v1",
+    "usa_chave_openai": false,
+    "chamadas_llm": 6,
+    "tokens_entrada": 2237,
+    "tokens_saida": 113
+  },
+  "resultado": {
+    "probabilidade": 0.9986424786256043,
+    "classificacao_risco": "alto",
+    "protocolos_sugeridos": [
+      {
+        "id": "P02",
+        "condicao": "Se carga do sistema > 85%",
+        "valor_observado": 92.0,
+        "acao": "abrir unidades temporárias"
+      },
+      {
+        "id": "P05",
+        "condicao": "Se disponibilidade_recursos < 30%",
+        "valor_observado": 25.0,
+        "acao": "redistribuir insumos"
+      },
+      {
+        "id": "P08",
+        "condicao": "Se densidade_eventos > 6",
+        "valor_observado": 7.0,
+        "acao": "ativar plano de contingência"
+      },
+      {
+        "id": "P10",
+        "condicao": "Se risco sistêmico alto",
+        "valor_observado": "alto",
+        "acao": "ativar estado de emergência"
+      }
+    ],
+    "acoes_operacionais": [
+      "abrir unidades temporárias",
+      "redistribuir insumos",
+      "ativar plano de contingência",
+      "ativar estado de emergência"
+    ],
+    "aviso": "Simulação acadêmica com dados sintéticos; não é diagnóstico nem orientação médica."
+  },
+  "fluxo": [
+    {
+      "tipo": "agente",
+      "nome": "Orquestrador"
+    },
+    {
+      "tipo": "handoff",
+      "origem": "Orquestrador",
+      "destino": "Analista de Risco"
+    },
+    {
+      "tipo": "agente",
+      "nome": "Analista de Risco"
+    },
+    {
+      "tipo": "tool",
+      "agente": "Analista de Risco",
+      "nome": "prever_risco"
+    },
+    {
+      "tipo": "handoff",
+      "origem": "Analista de Risco",
+      "destino": "Especialista em Protocolos"
+    },
+    {
+      "tipo": "agente",
+      "nome": "Especialista em Protocolos"
+    },
+    {
+      "tipo": "tool",
+      "agente": "Especialista em Protocolos",
+      "nome": "consultar_protocolos"
+    },
+    {
+      "tipo": "handoff",
+      "origem": "Especialista em Protocolos",
+      "destino": "Planejador de Resposta"
+    },
+    {
+      "tipo": "agente",
+      "nome": "Planejador de Resposta"
+    },
+    {
+      "tipo": "tool",
+      "agente": "Planejador de Resposta",
+      "nome": "planejar_resposta"
+    }
+  ],
+  "historico": [
+    {
+      "content": "Analise este caso simulado usando o pipeline completo: {\"idade_media\":62.0,\"carga_sistema\":92.0,\"tempo_espera\":75.0,\"fc_media\":118.0,\"spo2_media\":89.0,\"pa_sistolica\":100.0,\"temperatura\":37.5,\"densidade_eventos\":7,\"eventos_24h\":5,\"disponibilidade_recursos\":25.0}",
+      "role": "user"
+    },
+    {
+      "arguments": "{}",
+      "call_id": "call_pr30yagp",
+      "name": "transferir_para_analista",
+      "type": "function_call",
+      "id": "__fake_id__",
+      "provider_data": {
+        "model": "qwen3:0.6b",
+        "response_id": "chatcmpl-378"
+      }
+    },
+    {
+      "call_id": "call_pr30yagp",
+      "output": "{\"assistant\": \"Analista de Risco\"}",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{}",
+      "call_id": "call_4er7tb8c",
+      "name": "prever_risco",
+      "type": "function_call",
+      "id": "__fake_id__",
+      "provider_data": {
+        "model": "qwen3:0.6b",
+        "response_id": "chatcmpl-977"
+      }
+    },
+    {
+      "call_id": "call_4er7tb8c",
+      "output": "{\"probabilidade\":0.9986424786256043,\"classificacao_risco\":\"alto\"}",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{}",
+      "call_id": "call_ynrpgvbm",
+      "name": "transferir_para_protocolos",
+      "type": "function_call",
+      "id": "__fake_id__",
+      "provider_data": {
+        "model": "qwen3:0.6b",
+        "response_id": "chatcmpl-567"
+      }
+    },
+    {
+      "call_id": "call_ynrpgvbm",
+      "output": "{\"assistant\": \"Especialista em Protocolos\"}",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{}",
+      "call_id": "call_fcrqmzkj",
+      "name": "consultar_protocolos",
+      "type": "function_call",
+      "id": "__fake_id__",
+      "provider_data": {
+        "model": "qwen3:0.6b",
+        "response_id": "chatcmpl-380"
+      }
+    },
+    {
+      "call_id": "call_fcrqmzkj",
+      "output": "[{\"id\":\"P02\",\"condicao\":\"Se carga do sistema > 85%\",\"valor_observado\":92.0,\"acao\":\"abrir unidades temporárias\"},{\"id\":\"P05\",\"condicao\":\"Se disponibilidade_recursos < 30%\",\"valor_observado\":25.0,\"acao\":\"redistribuir insumos\"},{\"id\":\"P08\",\"condicao\":\"Se densidade_eventos > 6\",\"valor_observado\":7.0,\"acao\":\"ativar plano de contingência\"},{\"id\":\"P10\",\"condicao\":\"Se risco sistêmico alto\",\"valor_observado\":\"alto\",\"acao\":\"ativar estado de emergência\"}]",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{}",
+      "call_id": "call_6u6z17g1",
+      "name": "transferir_para_planejador",
+      "type": "function_call",
+      "id": "__fake_id__",
+      "provider_data": {
+        "model": "qwen3:0.6b",
+        "response_id": "chatcmpl-80"
+      }
+    },
+    {
+      "call_id": "call_6u6z17g1",
+      "output": "{\"assistant\": \"Planejador de Resposta\"}",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{}",
+      "call_id": "call_wgs9ldkg",
+      "name": "planejar_resposta",
+      "type": "function_call",
+      "id": "__fake_id__",
+      "provider_data": {
+        "model": "qwen3:0.6b",
+        "response_id": "chatcmpl-975"
+      }
+    },
+    {
+      "call_id": "call_wgs9ldkg",
+      "output": "{\"probabilidade\":0.9986424786256043,\"classificacao_risco\":\"alto\",\"protocolos_sugeridos\":[{\"id\":\"P02\",\"condicao\":\"Se carga do sistema > 85%\",\"valor_observado\":92.0,\"acao\":\"abrir unidades temporárias\"},{\"id\":\"P05\",\"condicao\":\"Se disponibilidade_recursos < 30%\",\"valor_observado\":25.0,\"acao\":\"redistribuir insumos\"},{\"id\":\"P08\",\"condicao\":\"Se densidade_eventos > 6\",\"valor_observado\":7.0,\"acao\":\"ativar plano de contingência\"},{\"id\":\"P10\",\"condicao\":\"Se risco sistêmico alto\",\"valor_observado\":\"alto\",\"acao\":\"ativar estado de emergência\"}],\"acoes_operacionais\":[\"abrir unidades temporárias\",\"redistribuir insumos\",\"ativar plano de contingência\",\"ativar estado de emergência\"],\"aviso\":\"Simulação acadêmica com dados sintéticos; não é diagnóstico nem orientação médica.\"}",
+      "type": "function_call_output"
+    }
+  ],
+  "entrada": {
+    "idade_media": 62.0,
+    "carga_sistema": 92.0,
+    "tempo_espera": 75.0,
+    "fc_media": 118.0,
+    "spo2_media": 89.0,
+    "pa_sistolica": 100.0,
+    "temperatura": 37.5,
+    "densidade_eventos": 7,
+    "eventos_24h": 5,
+    "disponibilidade_recursos": 25.0
+  }
+}

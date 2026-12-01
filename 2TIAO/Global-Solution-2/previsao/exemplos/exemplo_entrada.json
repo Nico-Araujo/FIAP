@@ -1,0 +1,16 @@
+{
+  "data": "2026-10-03",
+  "produto": "pao_frances",
+  "horario_corte": 15,
+  "feriado": 0,
+  "dia_pagamento": 0,
+  "temp_max": 27.5,
+  "chuva_mm": 14.0,
+  "produzido_ate_corte": 330,
+  "vendas_ate_corte": 230,
+  "nao_atendida_ate_corte": 0,
+  "estoque_no_corte": 100,
+  "vendas_ultima_hora": 22,
+  "vendas_penultima_hora": 25,
+  "producao_planejada_restante": 55
+}

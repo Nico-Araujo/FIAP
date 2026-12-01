@@ -1,0 +1,19 @@
+{
+  "versao_gerador": "1.0.0",
+  "semente": 42,
+  "inicio": "2025-01-01",
+  "fim": "2026-09-30",
+  "produtos": [
+    "pao_frances",
+    "pao_doce",
+    "croissant"
+  ],
+  "horarios_corte": [
+    15,
+    17
+  ],
+  "linhas_horaria": 24882,
+  "linhas_decisao": 3828,
+  "sha256_horaria": "dd61ea6ebcd45191",
+  "sha256_decisao": "36821463db8a39ea"
+}

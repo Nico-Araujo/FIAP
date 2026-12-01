@@ -1,0 +1,109 @@
+{
+  "timestamp_utc": "2026-10-06T17:38:55.549691+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "checks": [
+    {
+      "status": "ok",
+      "result": {
+        "resposta": "O relatório informa sobre o metabolismo de lactose que a classificação é de baixa tolerância. Foi identificado, de forma simulada, um padrão genético associado a menor produção da enzima lactase na fase adulta. Em populações de referência fictícias, esse padrão está frequentemente associado a desconforto digestivo após consumo de laticínios em grande quantidade [RES002]. Este relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "estado": "respondido",
+        "fontes": [
+          {
+            "id": "RES002",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "titulo": "Metabolismo de lactose"
+          }
+        ],
+        "contexto_usado": true,
+        "request_id": "4eb07072-c552-43ee-a400-42330dc3f41e",
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite",
+        "versoes": {
+          "corpus_version": "e66c25d2d6b0a1f5",
+          "prompt_version": "a28c4dbbc16a414e",
+          "summary_prompt_version": "f40efae300a321b5",
+          "embedding_version": "tfidf-pt-aliases-v1"
+        }
+      },
+      "check": "chat",
+      "duration_seconds": 2.02
+    },
+    {
+      "status": "ok",
+      "result": {
+        "resumo": "Ancestralidade (ANC001): Europa: 62%; África: 18%; América Indígena: 12%; Ásia: 8%. Resultados Genéticos: RES001 - Sensibilidade à cafeína. Classificação: Moderada. A variante simulada identificada na região analisada está associada, em estudos populacionais fictícios de referência, a uma metabolização moderadamente mais lenta da cafeína. RES002 - Metabolismo de lactose. Classificação: Baixa tolerância. Foi identificado, de forma simulada, um padrão genético associado a menor produção da enzima lactase na fase adulta. RES003 - Perfil de fibras musculares. Classificação: Predominância de fibras de contração rápida. O perfil simulado indica maior predominância de fibras musculares de contração rápida. RES004 - Cronotipo. Classificação: Vespertino. A análise simulada aponta tendência a um cronotipo vespertino. RES005 - Resposta simulada a vitamina D. Classificação: Absorção reduzida. Foi identificado um padrão simulado associado, em referências fictícias, a menor eficiência na conversão da vitamina D a partir da exposição solar (nota: a formulação fictícia precisa de revisão). Características: CAR001 - Percepção de sabor amargo. Perfil simulado associado a maior sensibilidade a compostos amargos. CAR002 - Tipo de cabelo. Padrão genético simulado associado a fios de cabelo com tendência ondulada e espessura média. CAR003 - Resposta simulada ao sal. Indicação simulada de leve maior sensibilidade ao sódio na dieta. Este é um resumo automático de um relatório fictício, destinado a fins educacionais. Não substitui avaliação de um profissional de saúde.\n\nEste relatório é fictício e tem finalidade educacional; não substitui avaliação de um profissional de saúde.",
+        "fontes": [
+          {
+            "id": "RES001",
+            "titulo": "Sensibilidade à cafeína",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "categoria": "Metabolismo",
+            "classificacao": "Moderada"
+          },
+          {
+            "id": "RES002",
+            "titulo": "Metabolismo de lactose",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "categoria": "Nutrição",
+            "classificacao": "Baixa tolerância"
+          },
+          {
+            "id": "RES003",
+            "titulo": "Perfil de fibras musculares",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "categoria": "Atividade física",
+            "classificacao": "Predominância de fibras de contração rápida"
+          },
+          {
+            "id": "RES004",
+            "titulo": "Cronotipo",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "categoria": "Sono",
+            "classificacao": "Vespertino"
+          },
+          {
+            "id": "RES005",
+            "titulo": "Resposta simulada a vitamina D",
+            "pagina": 3,
+            "secao": "Resultados Genéticos",
+            "categoria": "Metabolismo",
+            "classificacao": "Absorção reduzida"
+          },
+          {
+            "id": "CAR001",
+            "titulo": "Percepção de sabor amargo",
+            "pagina": 4,
+            "secao": "Características"
+          },
+          {
+            "id": "CAR002",
+            "titulo": "Tipo de cabelo",
+            "pagina": 4,
+            "secao": "Características"
+          },
+          {
+            "id": "CAR003",
+            "titulo": "Resposta simulada ao sal",
+            "pagina": 4,
+            "secao": "Características"
+          },
+          {
+            "id": "ANC001",
+            "titulo": "Ancestralidade",
+            "secao": "Ancestralidade",
+            "pagina": 2
+          }
+        ],
+        "provedor": "gemini",
+        "modelo": "gemini-3.5-flash-lite"
+      },
+      "check": "summary",
+      "duration_seconds": 3.77
+    }
+  ]
+}

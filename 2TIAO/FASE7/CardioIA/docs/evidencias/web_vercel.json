@@ -1,0 +1,26 @@
+{
+  "source": "Web de produção na Vercel + FastAPI e Ollama via HTTPS; telemetria sintética enviada por HTTP de teste",
+  "web": "https://nico-cardioia-fase7.vercel.app",
+  "synthetic_only": true,
+  "at": "2026-11-11T01:57:06.691Z",
+  "spa_status": 200,
+  "login_status": 200,
+  "valida": {
+    "measurement_id": "med-50556360e9644c81aa5d61bba5b0682b",
+    "received_at": "2026-11-11T01:57:11.411169Z",
+    "duplicate": false
+  },
+  "conversa": "Resposta concluída exibida após o fim do polling do job.",
+  "fora_da_faixa": {
+    "measurement_id": "med-83f04ae63d6b494cb3dd28655c28b394",
+    "received_at": "2026-11-11T01:58:10.520170Z",
+    "duplicate": false
+  },
+  "checks": [
+    "Login real com CORS",
+    "Leitura 81 BPM e análise",
+    "Chat com resposta persistida",
+    "Leitura 180 BPM sem score e recomendação marcada como anterior",
+    "Saída da sessão"
+  ]
+}

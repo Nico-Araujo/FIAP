@@ -1,0 +1,35 @@
+{
+  "eas_build_id": "60665000-5a66-461e-a7f6-2c25a1c68513",
+  "completed_at": "2026-11-11T02:22:01.387Z",
+  "project": "@nico-araujo/cardioia-fase7",
+  "platform": "ANDROID",
+  "profile": "preview",
+  "distribution": "internal",
+  "build_url": "https://expo.dev/accounts/nico-araujo/projects/cardioia-fase7/builds/60665000-5a66-461e-a7f6-2c25a1c68513",
+  "apk_url": "https://expo.dev/artifacts/eas/yThsjI3TQKRuaBoJCp7nMaZosOtBSa6_FkIgCPejPNE.apk",
+  "apk_bytes": 56551951,
+  "apk_sha256": "8e9eda42b382ebb886e23d859b7a420bc702ed113b85e7a3de61aeb2c1e2f2a1",
+  "application_id": "com.cardioia.fase7",
+  "min_sdk": 24,
+  "config_url": "https://nico-cardioia-fase7.vercel.app/runtime-config.json",
+  "verificacoes": [
+    "Download HTTPS, integridade do arquivo, alinhamento e assinatura Android",
+    "Identificador, projeto EAS e URL pública presentes no artefato",
+    "Funções de rede do app executadas contra a API pública com login, casos, painel e histórico"
+  ],
+  "teste_em_aparelho_fisico": {
+    "dispositivo": "Samsung Galaxy S23 FE",
+    "sistema": "Android 16",
+    "data_local": "2026-11-10",
+    "hora_da_captura_local": "23:44",
+    "evidencia": "android_s23_fe.jpg",
+    "confirmado": [
+      "APK instalado e aberto",
+      "Login da conta de demonstração",
+      "Painel com 180 BPM e 26 °C",
+      "Histórico com 81 e 180 BPM",
+      "Previsão fora do domínio e análise anterior identificada"
+    ],
+    "observacao": "Captura enviada pela equipe após o teste. A leitura de 180 BPM foi exibida sem score; a recomendação de uma leitura anterior ficou identificada por horário e referência."
+  }
+}

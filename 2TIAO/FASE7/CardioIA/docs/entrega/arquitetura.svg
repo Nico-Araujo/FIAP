@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="495" height="459" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 459" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="495" height="459"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-459)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="495" height="459" rx="12" ry="12" style="stroke: rgb(82%,88%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,97%,98%); fill-rule: evenodd;"/>
+			<text x="27" y="435" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,19%,26%); stroke:none;" transform="translate(0,870) scale(1,-1)">FLUXO DA DEMONSTRAÇÃO</text>
+			<text x="373.924951171875" y="435" style="font-family: Arial, sans-serif; font-size: 9.1px;fill: rgb(28%,38%,44%); stroke:none;" transform="translate(0,870) scale(1,-1)">Web e APK publicados</text>
+			<rect x="25" y="367" width="445" height="51" rx="8" ry="8" style="stroke: rgb(3%,46%,43%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="39" y="391" width="26" height="16" rx="4" ry="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,46%,43%); fill-rule: evenodd;"/>
+			<text x="47.272705078125" y="395" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,790) scale(1,-1)">01</text>
+			<text x="77" y="395" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(9%,19%,26%); stroke:none;" transform="translate(0,790) scale(1,-1)">Sensores simulados no Wokwi</text>
+			<text x="77" y="379" style="font-family: Arial, sans-serif; font-size: 9.8px;fill: rgb(28%,38%,44%); stroke:none;" transform="translate(0,758) scale(1,-1)">DHT22: temperatura em °C  |  Potenciômetro: BPM</text>
+			<path d="M 77,367 L 77,348 Z" style="stroke: rgb(3%,46%,43%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="73 349, 81 349, 77 342" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,46%,43%); fill-rule: evenodd;"/>
+			<text x="92" y="351.5" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(3%,46%,43%); stroke:none;" transform="translate(0,703) scale(1,-1)">Leitura digital e conversão do sinal analógico</text>
+			<rect x="25" y="291" width="445" height="51" rx="8" ry="8" style="stroke: rgb(3%,46%,43%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="39" y="315" width="26" height="16" rx="4" ry="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,46%,43%); fill-rule: evenodd;"/>
+			<text x="47.272705078125" y="319" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,638) scale(1,-1)">02</text>
+			<text x="77" y="319" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(9%,19%,26%); stroke:none;" transform="translate(0,638) scale(1,-1)">ESP32 com MicroPython</text>
+			<text x="77" y="303" style="font-family: Arial, sans-serif; font-size: 9.8px;fill: rgb(28%,38%,44%); stroke:none;" transform="translate(0,606) scale(1,-1)">Feedback por LED/OLED e fila local de até 20 leituras</text>
+			<path d="M 77,291 L 77,268 Z" style="stroke: rgb(3%,46%,43%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="73 269, 81 269, 77 262" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,46%,43%); fill-rule: evenodd;"/>
+			<text x="92" y="273.5" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(3%,46%,43%); stroke:none;" transform="translate(0,547) scale(1,-1)">POST /api/v1/telemetry • HTTPS via Cloudflare Quick Tunnel</text>
+			<rect x="25" y="198" width="445" height="64" rx="8" ry="8" style="stroke: rgb(3%,46%,43%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="39" y="235" width="26" height="16" rx="4" ry="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,46%,43%); fill-rule: evenodd;"/>
+			<text x="47.272705078125" y="239" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,478) scale(1,-1)">03</text>
+			<text x="77" y="239" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(9%,19%,26%); stroke:none;" transform="translate(0,478) scale(1,-1)">Backend Python + SQLite</text>
+			<text x="77" y="223" style="font-family: Arial, sans-serif; font-size: 9.8px;fill: rgb(28%,38%,44%); stroke:none;" transform="translate(0,446) scale(1,-1)">FastAPI valida o token e associa a leitura ao caso.</text>
+			<text x="77" y="210" style="font-family: Arial, sans-serif; font-size: 9.8px;fill: rgb(28%,38%,44%); stroke:none;" transform="translate(0,420) scale(1,-1)">Histórico, contexto sintético, previsão e análise persistidos.</text>
+			<path d="M 77,198 L 77,175 Z" style="stroke: rgb(3%,46%,43%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="73 176, 81 176, 77 169" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,46%,43%); fill-rule: evenodd;"/>
+			<text x="92" y="180.5" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(3%,46%,43%); stroke:none;" transform="translate(0,361) scale(1,-1)">Execução local da previsão e da análise assíncrona</text>
+			<rect x="25" y="105" width="445" height="64" rx="8" ry="8" style="stroke: rgb(3%,46%,43%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="39" y="142" width="26" height="16" rx="4" ry="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,46%,43%); fill-rule: evenodd;"/>
+			<text x="47.272705078125" y="146" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,292) scale(1,-1)">04</text>
+			<text x="77" y="146" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(9%,19%,26%); stroke:none;" transform="translate(0,292) scale(1,-1)">Modelo da Fase 6 + agentes no Ollama</text>
+			<text x="77" y="130" style="font-family: Arial, sans-serif; font-size: 9.8px;fill: rgb(28%,38%,44%); stroke:none;" transform="translate(0,260) scale(1,-1)">StandardScaler e LogisticRegression calculam o score.</text>
+			<text x="77" y="117" style="font-family: Arial, sans-serif; font-size: 9.8px;fill: rgb(28%,38%,44%); stroke:none;" transform="translate(0,234) scale(1,-1)">Quatro agentes e Qwen3:0.6b compõem a análise.</text>
+			<path d="M 77,105 L 77,85 Z" style="stroke: rgb(3%,46%,43%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="73 86, 81 86, 77 79" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,46%,43%); fill-rule: evenodd;"/>
+			<text x="92" y="89.0" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(3%,46%,43%); stroke:none;" transform="translate(0,178) scale(1,-1)">Risco e recomendações retornam via FastAPI em JSON</text>
+			<rect x="25" y="15" width="445" height="64" rx="8" ry="8" style="stroke: rgb(3%,46%,43%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="39" y="52" width="26" height="16" rx="4" ry="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,46%,43%); fill-rule: evenodd;"/>
+			<text x="47.272705078125" y="56" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 8.5px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,112) scale(1,-1)">05</text>
+			<text x="77" y="56" style="font-family: Arial, sans-serif; font-weight: bold; font-size: 12.5px;fill: rgb(9%,19%,26%); stroke:none;" transform="translate(0,112) scale(1,-1)">Web na Vercel e APK do Expo</text>
+			<text x="77" y="40" style="font-family: Arial, sans-serif; font-size: 9.8px;fill: rgb(28%,38%,44%); stroke:none;" transform="translate(0,80) scale(1,-1)">Login com JWT e consulta periódica ao painel.</text>
+			<text x="77" y="27" style="font-family: Arial, sans-serif; font-size: 9.8px;fill: rgb(28%,38%,44%); stroke:none;" transform="translate(0,54) scale(1,-1)">Web validada  |  login e leituras no Android 16</text>
+		</g>
+	</g>
+</svg>

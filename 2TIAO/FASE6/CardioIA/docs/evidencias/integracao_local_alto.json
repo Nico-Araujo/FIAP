@@ -1,0 +1,52 @@
+{
+  "modo": "conferencia_local_sem_agentes",
+  "resultado": {
+    "probabilidade": 0.9986424786256043,
+    "classificacao_risco": "alto",
+    "protocolos_sugeridos": [
+      {
+        "id": "P02",
+        "condicao": "Se carga do sistema > 85%",
+        "valor_observado": 92.0,
+        "acao": "abrir unidades temporárias"
+      },
+      {
+        "id": "P05",
+        "condicao": "Se disponibilidade_recursos < 30%",
+        "valor_observado": 25.0,
+        "acao": "redistribuir insumos"
+      },
+      {
+        "id": "P08",
+        "condicao": "Se densidade_eventos > 6",
+        "valor_observado": 7.0,
+        "acao": "ativar plano de contingência"
+      },
+      {
+        "id": "P10",
+        "condicao": "Se risco sistêmico alto",
+        "valor_observado": "alto",
+        "acao": "ativar estado de emergência"
+      }
+    ],
+    "acoes_operacionais": [
+      "abrir unidades temporárias",
+      "redistribuir insumos",
+      "ativar plano de contingência",
+      "ativar estado de emergência"
+    ],
+    "aviso": "Simulação acadêmica com dados sintéticos; não é diagnóstico nem orientação médica."
+  },
+  "entrada": {
+    "idade_media": 62.0,
+    "carga_sistema": 92.0,
+    "tempo_espera": 75.0,
+    "fc_media": 118.0,
+    "spo2_media": 89.0,
+    "pa_sistolica": 100.0,
+    "temperatura": 37.5,
+    "densidade_eventos": 7,
+    "eventos_24h": 5,
+    "disponibilidade_recursos": 25.0
+  }
+}

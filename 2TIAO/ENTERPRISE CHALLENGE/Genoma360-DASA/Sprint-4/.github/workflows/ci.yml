@@ -1,0 +1,49 @@
+name: Validação Genoma360
+on:
+  push:
+    paths-ignore:
+      - document/docs/**
+      - document/evidencias/**
+      - README.md
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      LLM_PROVIDER: mock
+      GENOMA_RUNTIME_DIR: ${{ github.workspace }}/.runtime
+      ANONYMIZED_TELEMETRY: "False"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install -r config/requirements.txt
+      - run: npm install -g pnpm@10.34.3
+      - run: python -m src.backend.rag.indexar
+      - run: pytest -q --junitxml=document/evidencias/testes.xml
+      - run: python -m src.scripts.avaliar --provider mock
+      - run: pnpm --dir src/frontend install --frozen-lockfile
+      - run: pnpm --dir src/frontend build
+      - run: docker build -t genoma360:ci .
+      - run: docker run -d --name genoma-ci -p 127.0.0.1:8765:8000 genoma360:ci
+      - run: python -m src.scripts.validar_http --base-url http://127.0.0.1:8765
+      - name: Registrar log do container
+        if: always()
+        run: docker logs genoma-ci > document/evidencias/docker-log.txt 2>&1 || true
+      - name: Encerrar container de teste
+        if: always()
+        run: docker rm -f genoma-ci || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: validacao-offline
+          path: document/evidencias/
+          retention-days: 7

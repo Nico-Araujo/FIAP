@@ -1,0 +1,11 @@
+# Ignorar segredos
+.env
+.env.txt
+
+# Ignorar arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Ignorar arquivos de sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+import { PieChart, Pie, Cell, Tooltip, Legend, ResponsiveContainer } from 'recharts'
+const colors = ['#5d55c9','#8c86df','#bcb8ef','#dedcff']
+export default function AncestralidadeChart({ data = [] }) { const normalized = data.map((item) => ({ name:item.regiao || item.nome || item.region, value:Number(item.percentual ?? item.porcentagem ?? item.value ?? 0) })).filter((x) => x.value)
+ return <div style={{width:'100%',height:270}}>{normalized.length ? <ResponsiveContainer><PieChart><Pie data={normalized} dataKey="value" nameKey="name" innerRadius={58} outerRadius={88} paddingAngle={3}>{normalized.map((_,i)=><Cell key={i} fill={colors[i%colors.length]}/>)}</Pie><Tooltip formatter={(v)=>`${v}%`}/><Legend verticalAlign="bottom" height={30}/></PieChart></ResponsiveContainer> : <div className="empty">Dados de ancestralidade ainda não disponíveis.</div>}</div> }

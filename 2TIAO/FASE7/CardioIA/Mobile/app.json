@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "CardioIA",
+    "slug": "cardioia-fase7",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.cardioia.fase7",
+      "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "782e7bce-01dc-4fb6-94ea-4a9c09de98f6"
+      }
+    },
+    "owner": "nico-araujo"
+  }
+}

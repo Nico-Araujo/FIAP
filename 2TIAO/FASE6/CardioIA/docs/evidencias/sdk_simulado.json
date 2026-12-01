@@ -1,0 +1,185 @@
+{
+  "modo": "runner_real_sdk_com_llm_simulado",
+  "chamada_llm_real": false,
+  "entrada": {
+    "idade_media": 62.0,
+    "carga_sistema": 92.0,
+    "tempo_espera": 75.0,
+    "fc_media": 118.0,
+    "spo2_media": 89.0,
+    "pa_sistolica": 100.0,
+    "temperatura": 37.5,
+    "densidade_eventos": 7,
+    "eventos_24h": 5,
+    "disponibilidade_recursos": 25.0
+  },
+  "resultado": {
+    "probabilidade": 0.9986424786256043,
+    "classificacao_risco": "alto",
+    "protocolos_sugeridos": [
+      {
+        "id": "P02",
+        "condicao": "Se carga do sistema > 85%",
+        "valor_observado": 92.0,
+        "acao": "abrir unidades temporárias"
+      },
+      {
+        "id": "P05",
+        "condicao": "Se disponibilidade_recursos < 30%",
+        "valor_observado": 25.0,
+        "acao": "redistribuir insumos"
+      },
+      {
+        "id": "P08",
+        "condicao": "Se densidade_eventos > 6",
+        "valor_observado": 7.0,
+        "acao": "ativar plano de contingência"
+      },
+      {
+        "id": "P10",
+        "condicao": "Se risco sistêmico alto",
+        "valor_observado": "alto",
+        "acao": "ativar estado de emergência"
+      }
+    ],
+    "acoes_operacionais": [
+      "abrir unidades temporárias",
+      "redistribuir insumos",
+      "ativar plano de contingência",
+      "ativar estado de emergência"
+    ],
+    "aviso": "Simulação acadêmica com dados sintéticos; não é diagnóstico nem orientação médica."
+  },
+  "fluxo": [
+    {
+      "tipo": "agente",
+      "nome": "Orquestrador"
+    },
+    {
+      "tipo": "handoff",
+      "origem": "Orquestrador",
+      "destino": "Analista de Risco"
+    },
+    {
+      "tipo": "agente",
+      "nome": "Analista de Risco"
+    },
+    {
+      "tipo": "tool",
+      "agente": "Analista de Risco",
+      "nome": "prever_risco"
+    },
+    {
+      "tipo": "handoff",
+      "origem": "Analista de Risco",
+      "destino": "Especialista em Protocolos"
+    },
+    {
+      "tipo": "agente",
+      "nome": "Especialista em Protocolos"
+    },
+    {
+      "tipo": "tool",
+      "agente": "Especialista em Protocolos",
+      "nome": "consultar_protocolos"
+    },
+    {
+      "tipo": "handoff",
+      "origem": "Especialista em Protocolos",
+      "destino": "Planejador de Resposta"
+    },
+    {
+      "tipo": "agente",
+      "nome": "Planejador de Resposta"
+    },
+    {
+      "tipo": "tool",
+      "agente": "Planejador de Resposta",
+      "nome": "planejar_resposta"
+    }
+  ],
+  "historico": [
+    {
+      "content": "Analise este caso simulado usando o pipeline completo: {\"idade_media\":62.0,\"carga_sistema\":92.0,\"tempo_espera\":75.0,\"fc_media\":118.0,\"spo2_media\":89.0,\"pa_sistolica\":100.0,\"temperatura\":37.5,\"densidade_eventos\":7,\"eventos_24h\":5,\"disponibilidade_recursos\":25.0}",
+      "role": "user"
+    },
+    {
+      "arguments": "{}",
+      "call_id": "test-call-1",
+      "name": "transferir_para_analista",
+      "type": "function_call",
+      "id": "test-tool-1",
+      "status": "completed"
+    },
+    {
+      "call_id": "test-call-1",
+      "output": "{\"assistant\": \"Analista de Risco\"}",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{}",
+      "call_id": "test-call-2",
+      "name": "prever_risco",
+      "type": "function_call",
+      "id": "test-tool-2",
+      "status": "completed"
+    },
+    {
+      "call_id": "test-call-2",
+      "output": "{\"probabilidade\":0.9986424786256043,\"classificacao_risco\":\"alto\"}",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{}",
+      "call_id": "test-call-3",
+      "name": "transferir_para_protocolos",
+      "type": "function_call",
+      "id": "test-tool-3",
+      "status": "completed"
+    },
+    {
+      "call_id": "test-call-3",
+      "output": "{\"assistant\": \"Especialista em Protocolos\"}",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{}",
+      "call_id": "test-call-4",
+      "name": "consultar_protocolos",
+      "type": "function_call",
+      "id": "test-tool-4",
+      "status": "completed"
+    },
+    {
+      "call_id": "test-call-4",
+      "output": "[{\"id\":\"P02\",\"condicao\":\"Se carga do sistema > 85%\",\"valor_observado\":92.0,\"acao\":\"abrir unidades temporárias\"},{\"id\":\"P05\",\"condicao\":\"Se disponibilidade_recursos < 30%\",\"valor_observado\":25.0,\"acao\":\"redistribuir insumos\"},{\"id\":\"P08\",\"condicao\":\"Se densidade_eventos > 6\",\"valor_observado\":7.0,\"acao\":\"ativar plano de contingência\"},{\"id\":\"P10\",\"condicao\":\"Se risco sistêmico alto\",\"valor_observado\":\"alto\",\"acao\":\"ativar estado de emergência\"}]",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{}",
+      "call_id": "test-call-5",
+      "name": "transferir_para_planejador",
+      "type": "function_call",
+      "id": "test-tool-5",
+      "status": "completed"
+    },
+    {
+      "call_id": "test-call-5",
+      "output": "{\"assistant\": \"Planejador de Resposta\"}",
+      "type": "function_call_output"
+    },
+    {
+      "arguments": "{}",
+      "call_id": "test-call-6",
+      "name": "planejar_resposta",
+      "type": "function_call",
+      "id": "test-tool-6",
+      "status": "completed"
+    },
+    {
+      "call_id": "test-call-6",
+      "output": "{\"probabilidade\":0.9986424786256043,\"classificacao_risco\":\"alto\",\"protocolos_sugeridos\":[{\"id\":\"P02\",\"condicao\":\"Se carga do sistema > 85%\",\"valor_observado\":92.0,\"acao\":\"abrir unidades temporárias\"},{\"id\":\"P05\",\"condicao\":\"Se disponibilidade_recursos < 30%\",\"valor_observado\":25.0,\"acao\":\"redistribuir insumos\"},{\"id\":\"P08\",\"condicao\":\"Se densidade_eventos > 6\",\"valor_observado\":7.0,\"acao\":\"ativar plano de contingência\"},{\"id\":\"P10\",\"condicao\":\"Se risco sistêmico alto\",\"valor_observado\":\"alto\",\"acao\":\"ativar estado de emergência\"}],\"acoes_operacionais\":[\"abrir unidades temporárias\",\"redistribuir insumos\",\"ativar plano de contingência\",\"ativar estado de emergência\"],\"aviso\":\"Simulação acadêmica com dados sintéticos; não é diagnóstico nem orientação médica.\"}",
+      "type": "function_call_output"
+    }
+  ]
+}

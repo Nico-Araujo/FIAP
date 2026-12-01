@@ -6,7 +6,7 @@
 
 <br>
 
-# 🎓 Graduação ON em Inteligência Artificial  
+# 🎓 Graduação ON em Inteligência Artificial
 ## 📚 Repositório Oficial de Projetos e Trabalhos Acadêmicos
 
 ---
@@ -44,28 +44,14 @@ Organizar e versionar todo o fluxo de desenvolvimento acadêmico, garantindo:
 
 ---
 
-## 🧠 Estrutura Macro do Repositório
+## Projetos por ano
 
-```bash
-📂 FIAP-GRAD-ON-IA
-│
-├── 📂 ANO1
-│   ├── 📂 FASE1
-│   │   ├── 📂 NOME-DA-ATIVIDADE1
-│   │   ├── 📂 NOME-DA-ATIVIDADE2
-│   │   ├── 📂 NOME-DA-ATIVIDADE3
-│   ├── 📂 FASE2
-│   ├── 📂 FASE3
-│   └── 📂 ...
-│
-├── 📂 ANO2
-│   ├── 📂 FASE1
-│   ├── 📂 FASE2
-│   ├── 📂 FASE3
-│   └── 📂 ...
-│
-└── README.md
-```
+| Ano | Projetos |
+| --- | --- |
+| [1º ano · 2025](1TIAO/README.md) | FarmTech Solutions, Hermes Reply e Global Solutions de 2025 |
+| [2º ano · 2026](2TIAO/README.md) | CardioIA, Genoma360 (Dasa) e Global Solutions de 2026 |
+
+Os índices levam às entregas por fase, sprint ou semestre e registram os repositórios de origem.
 
 ---
 

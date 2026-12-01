@@ -1,0 +1,31 @@
+{
+  "treino": {
+    "inicio": "2025-01-01",
+    "fim": "2026-03-22",
+    "dias": 446,
+    "registros": 2676
+  },
+  "validacao": {
+    "inicio": "2026-03-23",
+    "fim": "2026-06-26",
+    "dias": 96,
+    "registros": 576
+  },
+  "teste": {
+    "inicio": "2026-06-27",
+    "fim": "2026-09-30",
+    "dias": 96,
+    "registros": 576
+  },
+  "alvo": "sobra_final (unidades de sobra no fechamento, 19h)",
+  "excluidas_por_vazamento": [
+    "ref_descarte_final",
+    "ref_producao_total_dia",
+    "ref_vendas_total_dia",
+    "ref_nao_atendida_total_dia",
+    "ref_ruptura_dia"
+  ],
+  "ajustes_no_treino": [
+    "hist_sobra_prod_dow (média por produto × dia da semana)"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "modelo_escolhido": "hist_gradient_boosting",
+  "MAE_validacao": {
+    "referencia_historica": 25.869,
+    "ridge": 4.772,
+    "hist_gradient_boosting": 3.984
+  },
+  "features": [
+    "produto",
+    "horario_corte",
+    "dia_semana",
+    "mes",
+    "feriado",
+    "dia_pagamento",
+    "temp_max",
+    "chuva_mm",
+    "produzido_ate_corte",
+    "vendas_ate_corte",
+    "nao_atendida_ate_corte",
+    "estoque_no_corte",
+    "vendas_ultima_hora",
+    "vendas_penultima_hora",
+    "producao_planejada_restante",
+    "estoque_projetado_sem_venda",
+    "ritmo_vendas_2h",
+    "giro_ate_corte",
+    "hist_sobra_prod_dow"
+  ],
+  "versao_base_treino": "treino 2025-01-01..2026-03-22 + validação 2026-03-23..2026-06-26 (refit)",
+  "teste": "2026-06-27..2026-09-30",
+  "subestimacao_media_top10pct_sobras": 10.0,
+  "semente": 42,
+  "inferencia": "python prever.py entrada.json"
+}

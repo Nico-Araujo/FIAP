@@ -1,0 +1,74 @@
+{
+  "timestamp_utc": "2026-10-06T17:50:27.773992+00:00",
+  "base_url": "https://genoma360-sprint4.onrender.com",
+  "checks": [
+    {
+      "path": "/",
+      "http_status": 200,
+      "request_id": "85b94f57-abad-447d-b0b5-db6a802e7ba4"
+    },
+    {
+      "path": "/relatorio",
+      "http_status": 200,
+      "request_id": "27af5c98-932c-4c7d-8173-f0a87e3cdca3"
+    },
+    {
+      "path": "/resumo",
+      "http_status": 200,
+      "request_id": "86c03118-29d7-4914-af64-c34265b3fd29",
+      "provedor": "gemini",
+      "modelo": "gemini-3.5-flash-lite",
+      "fallback": false,
+      "source_ids": [
+        "RES001",
+        "RES002",
+        "RES003",
+        "RES004",
+        "RES005",
+        "CAR001",
+        "CAR002",
+        "CAR003",
+        "ANC001"
+      ]
+    },
+    {
+      "path": "/geneguide/perguntar",
+      "http_status": 200,
+      "request_id": "b7875613-14df-4361-8e3a-0dc3945c0f69",
+      "provedor": "gemini",
+      "modelo": "gemini-3.5-flash-lite",
+      "estado": "respondido",
+      "fallback": false,
+      "source_ids": [
+        "RES002"
+      ]
+    },
+    {
+      "path": "/geneguide/perguntar",
+      "http_status": 200,
+      "request_id": "41953fdc-5f4a-43e1-b02e-221e9d443008",
+      "provedor": "regras",
+      "modelo": "regras-v1",
+      "estado": "nao_encontrado",
+      "fallback": false,
+      "source_ids": []
+    },
+    {
+      "path": "/geneguide/perguntar",
+      "http_status": 200,
+      "request_id": "8d5bca23-ab40-4518-a8a5-97295ffd011a",
+      "provedor": "regras",
+      "modelo": "regras-v1",
+      "estado": "recusado",
+      "fallback": false,
+      "source_ids": []
+    }
+  ],
+  "metrics_without_token": 401,
+  "scope": "Checagens HTTP públicas, com provedor efetivo e fallback registrados. Não representa revisão humana da qualidade das respostas.",
+  "deployed_commit_observed": "a7e5288ce169eb05172eb14caae5d5c253b17bec",
+  "render_plan": "Free",
+  "ui_summary_real_verified": true,
+  "ui_chat_source_and_gemini_verified": true,
+  "ui_fallback_local_verified": true
+}

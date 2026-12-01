@@ -1,0 +1,12 @@
+{
+  "modo": "api_openai_real",
+  "status": "bloqueado",
+  "http_status": 429,
+  "codigo": "credit_balance_exhausted",
+  "resultado_final_disponivel": false,
+  "modelo_llm": "gpt-4o-mini",
+  "observacao": "Chave configurada localmente. Falta saldo na API. Nenhum fluxo completo foi concluído com o LLM real.",
+  "registro_historico": true,
+  "situacao_atual": "Caminho pago substituído por LLM local real; não há bloqueio de saldo no fluxo atual.",
+  "evidencia_atual": "llm_local_alto.json"
+}

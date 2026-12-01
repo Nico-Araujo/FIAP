@@ -1,0 +1,53 @@
+{
+  "algoritmo": "StandardScaler + LogisticRegression",
+  "seed": 42,
+  "registros": 5000,
+  "treino": 3500,
+  "teste": 1500,
+  "acuracia": 0.8193333333333334,
+  "matriz_confusao": [
+    [
+      1013,
+      88
+    ],
+    [
+      183,
+      216
+    ]
+  ],
+  "ordem_classes": [
+    0,
+    1
+  ],
+  "relatorio_classificacao": {
+    "0": {
+      "precision": 0.846989966555184,
+      "recall": 0.9200726612170754,
+      "f1-score": 0.8820200261210275,
+      "support": 1101.0
+    },
+    "1": {
+      "precision": 0.7105263157894737,
+      "recall": 0.5413533834586466,
+      "f1-score": 0.6145092460881935,
+      "support": 399.0
+    },
+    "accuracy": 0.8193333333333334,
+    "macro avg": {
+      "precision": 0.7787581411723288,
+      "recall": 0.7307130223378611,
+      "f1-score": 0.7482646361046105,
+      "support": 1500.0
+    },
+    "weighted avg": {
+      "precision": 0.8106906354515051,
+      "recall": 0.8193333333333334,
+      "f1-score": 0.8108621586322936,
+      "support": 1500.0
+    }
+  },
+  "distribuicao_classes": {
+    "0": 3671,
+    "1": 1329
+  }
+}
