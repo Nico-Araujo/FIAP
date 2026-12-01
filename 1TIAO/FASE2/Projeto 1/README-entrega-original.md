@@ -89,3 +89,7 @@ Desenvolver um sistema de banco de dados para guardar informações de sensores 
 - Uma plantação pode ter vários ajustes (1:N)
 
 
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

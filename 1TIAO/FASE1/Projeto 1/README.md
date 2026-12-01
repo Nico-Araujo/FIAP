@@ -85,3 +85,8 @@ O grupo analisou o artigo:
 ```bash
 # Requisitos: Python 3+
 python main.py
+
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

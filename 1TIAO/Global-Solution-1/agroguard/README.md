@@ -28,3 +28,8 @@ streamlit run app.py
 
 ## Frase para o vídeo:
 "QUERO CONCORRER"
+
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

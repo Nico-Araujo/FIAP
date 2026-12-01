@@ -37,7 +37,7 @@ Esta documentação tem como objetivo demonstrar, de forma estruturada, o que fo
 - Nícolas Antonio Silva Araujo
 - Mariana Barbui dos Santos Zitelli
 - Thiago Gomes
-- Vitoria Pereira Bagatin
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)
 - Juliano Romeiro Rodrigues
 
 ---
@@ -162,3 +162,7 @@ Ao final desta fase, consolidei:
 ## 📋 Licença
 
 <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/SabrinaOtoni/TEMPLATE-FIAP-GRAD-ON-IA">MODELO GIT FIAP</a> por <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://fiap.com.br">FIAP</a> está licenciado sobre <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
+
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)

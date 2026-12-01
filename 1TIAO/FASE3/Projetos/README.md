@@ -97,3 +97,7 @@ python integracao_clima.py
 - **Streamlit** oferece uma interface amigável para leigos.
 - **API pública** dá inteligência ao sistema com base em clima real.
 
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

@@ -97,3 +97,7 @@ Gestao_de_Insumos/
 
 ✨ Desenvolvido com Python + Oracle para soluções inteligentes no campo!
 
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

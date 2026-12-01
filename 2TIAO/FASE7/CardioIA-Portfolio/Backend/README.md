@@ -24,3 +24,8 @@ python -m pytest -q
 Os testes automatizados usam um substituto do LLM. Para testar com o Ollama rodando, execute `python scripts/smoke_api.py` com a API local ativa. O script grava respostas da demonstração em `docs/evidencias/`; mantenha esses registros locais.
 
 Veja o [contrato HTTP e de dados](../docs/contrato-api.md). O endpoint experimental de classificação de imagem fica indisponível sem o modelo correspondente.
+
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

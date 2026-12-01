@@ -16,3 +16,8 @@ python docs/entrega/gerar-relatorio.py
 ```
 
 O script procura as fontes Liberation Sans Regular e Bold em `/usr/share/fonts/truetype/liberation`. Se estiverem em outra pasta, indique-a em `CARDIOIA_REPORT_FONT_DIR`. A geração atualiza o SVG e o PDF. Abra o PDF para conferir a diagramação e o limite de cinco páginas antes da entrega.
+
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

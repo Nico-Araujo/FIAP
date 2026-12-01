@@ -77,3 +77,8 @@ A suíte cobre autenticação, isolamento de casos, validação, idempotência, 
 - O texto livre do modelo local pode conter imprecisões. As interfaces devem manter o aviso acadêmico visível; a previsão numérica e os protocolos da análise vêm dos módulos validados, sem serem recalculados pelo chat.
 
 Referências: [FastAPI — OAuth2/JWT](https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/), [Agents SDK — modelos](https://openai.github.io/openai-agents-python/models/), [Cloudflare Quick Tunnels](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/).
+
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

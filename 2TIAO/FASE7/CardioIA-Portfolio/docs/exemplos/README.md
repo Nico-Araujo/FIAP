@@ -10,3 +10,8 @@ Estes arquivos são **fixtures de formato**, com dados sintéticos e identificad
 - `painel.json`: resposta do painel com uma análise na fila.
 
 Para desenhar o estado sem dados, usar `measurement`, `prediction` e `analysis` como `null`; para erro de conexão, manter a última leitura com seu horário e mostrar que a atualização falhou. Não criar risco “baixo” como valor padrão.
+
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

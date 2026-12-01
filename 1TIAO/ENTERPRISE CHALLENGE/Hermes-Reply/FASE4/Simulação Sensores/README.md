@@ -51,3 +51,8 @@ Você verá três gráficos:
 - Temperatura x Tempo (com alertas)
 - Vibração x Tempo (com alertas)
 - Distância x Tempo (com zonas críticas)
+
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

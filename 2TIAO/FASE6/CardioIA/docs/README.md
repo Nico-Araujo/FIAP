@@ -11,3 +11,8 @@
 - `evidencias/llm_local_*.json`: execução real com Qwen3/Ollama local.
 - `evidencias/demonstracao_comandos.json`: comandos e resultados reais usados na prévia da demonstração.
 - `evidencias/sdk_integracao_*.json`: testes com substituto explícito do LLM, separados das execuções reais.
+
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

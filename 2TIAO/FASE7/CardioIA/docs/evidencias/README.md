@@ -23,3 +23,8 @@ A URL em `backend_publica.json` identifica o túnel usado nessa execução. É t
 Reprodução: [guia do backend](../../Backend/README.md). Os arquivos de `docs/exemplos` são fixtures de formato, separados destes registros de execução.
 
 Capturas de publicação: [histórico de deploys da Vercel](vercel_deploys.jpg) e [build Android concluído no Expo](expo_build.jpg).
+
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

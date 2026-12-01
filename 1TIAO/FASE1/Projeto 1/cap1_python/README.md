@@ -50,3 +50,8 @@ Após executar, o programa exibirá o seguinte menu:
 ```
 
 Basta digitar a opção desejada e seguir as instruções na tela.
+
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

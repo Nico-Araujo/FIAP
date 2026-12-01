@@ -8,8 +8,8 @@ Projeto acadêmico em dupla do tecnólogo em Inteligência Artificial da FIAP. O
 
 ## Contribuições
 
-- **Nicolas Antonio Silva Araujo** — integração do repositório, backend em Python e FastAPI, conexão do modelo e dos agentes com a API, firmware em MicroPython e documentação técnica.
-- **Vitória Pereira Bagatin** — experiência visual e desenvolvimento dos clientes Web em React e Android em React Native com Expo.
+- **[Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)** — integração do repositório, backend em Python e FastAPI, conexão do modelo e dos agentes com a API, firmware em MicroPython e documentação técnica.
+- **[Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)** — experiência visual e desenvolvimento dos clientes Web em React e Android em React Native com Expo.
 
 O classificador e o fluxo de agentes foram desenvolvidos na Fase 6. Na Fase 7, a dupla integrou esses componentes à telemetria e às interfaces.
 

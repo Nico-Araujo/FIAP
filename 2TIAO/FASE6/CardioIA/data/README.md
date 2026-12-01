@@ -6,3 +6,7 @@
 
 O rótulo resulta de ao menos duas entre seis condições verdadeiras, exatamente como no enunciado. A base não contém uma coluna de `risk_score`, que poderia expor a fórmula do alvo ao treinamento.
 
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

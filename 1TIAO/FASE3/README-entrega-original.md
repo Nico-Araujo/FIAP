@@ -46,3 +46,8 @@ A bomba é ativada quando:
 1. Conecte os componentes conforme o diagrama
 2. Carregue o código para o ESP32 usando Arduino IDE
 3. Abra o Monitor Serial para visualizar as leituras
+
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)

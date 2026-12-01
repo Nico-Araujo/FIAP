@@ -37,3 +37,8 @@ A configuração dura apenas na memória da sessão. Não coloque tokens no cód
 O botão azul pausa e retoma os envios. Enquanto a rede está pausada ou falha, a fila de até 20 registros continua recebendo amostras e descarta as mais antigas que ainda não foram tentadas, preservando a primeira leitura da sessão e um envio de resultado incerto. A primeira leitura abre a sessão no servidor. Depois, a leitura atual tem prioridade sobre o histórico. Uma repetição preserva os mesmos campos, para a API reconhecer duplicatas. Os reenvios respeitam o limite de requisições e recebem espera maior em caso de falha temporária. A fila não sobrevive a um reinício.
 
 O monitor serial mostra o status HTTP e `boot_id`/sequência. Use `local` para interromper os envios e limpar a configuração em memória. O [contrato](../docs/contrato-api.md) descreve como localizar a medição e o resultado de IA no painel da API. O túnel é temporário, e o gateway público do Wokwi é para dados de teste. Veja a [documentação de Wi-Fi do Wokwi](https://docs.wokwi.com/guides/esp32-wifi) e a [documentação TLS do MicroPython](https://docs.micropython.org/en/latest/library/ssl.html).
+
+## Perfis no LinkedIn
+
+- [Nicolas Antonio Silva Araujo](https://www.linkedin.com/in/nicolas--araujo/)
+- [Vitória Pereira Bagatin](https://www.linkedin.com/in/vitoria-bagatin-31ba88266/)
